@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Percentage Calculator — Percent Of, Increase &amp; Decrease Online Free — ToolNest</title>
+<meta name="description" content="Free percentage calculator: find what percent of a number, what percent one number is of another, and percentage increase or decrease. Instant answers, no sign-up.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › Percentage Calculator</p>
+  <div class="tool-head">
+    <h1>Percentage Calculator</h1>
+    <p class="lede">Discounts, marks, tips, growth — answer the three everyday percentage questions instantly.</p>
+  </div>
+  <div class="privacy-note">🔒 Private by design — your numbers never leave your device. Everything runs in your browser.</div>
+
+  <div class="panel">
+    <h3 style="margin-top:0">What is X% of Y?</h3>
+    <div class="row">
+      <div class="field">
+        <label for="p1">Percent (%)</label>
+        <input type="number" id="p1" step="any" value="20" placeholder="e.g. 20">
+      </div>
+      <div class="field">
+        <label for="v1">Of number</label>
+        <input type="number" id="v1" step="any" value="500" placeholder="e.g. 500">
+      </div>
+    </div>
+    <div class="result-box show"><div class="main" id="r1">—</div></div>
+
+    <h3 style="margin-top:28px">X is what percent of Y?</h3>
+    <div class="row">
+      <div class="field">
+        <label for="v2">Value</label>
+        <input type="number" id="v2" step="any" value="45" placeholder="e.g. 45">
+      </div>
+      <div class="field">
+        <label for="v3">Out of total</label>
+        <input type="number" id="v3" step="any" value="60" placeholder="e.g. 60">
+      </div>
+    </div>
+    <div class="result-box show"><div class="main" id="r2">—</div></div>
+
+    <h3 style="margin-top:28px">Increase or decrease a number by a percent</h3>
+    <div class="row">
+      <div class="field">
+        <label for="v4">Starting number</label>
+        <input type="number" id="v4" step="any" value="1000" placeholder="e.g. 1000">
+      </div>
+      <div class="field">
+        <label for="p2">Percent (%)</label>
+        <input type="number" id="p2" step="any" value="10" placeholder="e.g. 10">
+      </div>
+    </div>
+    <div class="field">
+      <label for="mode">Direction</label>
+      <select id="mode">
+        <option value="increase" selected>Increase by this percent</option>
+        <option value="decrease">Decrease by this percent</option>
+      </select>
+    </div>
+    <div class="result-box show">
+      <div class="main" id="r3">—</div>
+      <div class="sub" id="r3sub"></div>
+    </div>
+
+    <button type="button" class="btn" id="calcBtn" style="margin-top:20px">Calculate</button>
+    <div class="error" id="error"></div>
+  </div>
+
+  <section class="content">
+    <h2>How to use the percentage calculator</h2>
+    <ol>
+      <li><strong>Discount or share:</strong> use the first box — for example, 20% of 500 is 100.</li>
+      <li><strong>Marks or progress:</strong> use the second box — 45 out of 60 is 75%.</li>
+      <li><strong>Price or salary change:</strong> use the third box to add or subtract a percentage from any number.</li>
+    </ol>
+    <p>Answers update as you type, so you can try different values quickly.</p>
+
+    <h2>Percentage formulas</h2>
+    <ul>
+      <li><strong>X% of Y</strong> = (X ÷ 100) × Y</li>
+      <li><strong>X as a percent of Y</strong> = (X ÷ Y) × 100</li>
+      <li><strong>Increase by X%</strong> = Y + (X ÷ 100) × Y</li>
+      <li><strong>Decrease by X%</strong> = Y − (X ÷ 100) × Y</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I calculate a discount?</summary>
+        <p>Use the third calculator: enter the original price, the discount percent, and choose "Decrease". For a 1,000 item at 10% off, the answer is 900 — you save 100.</p>
+      </details>
+      <details>
+        <summary>How do I convert marks to a percentage?</summary>
+        <p>Use the second calculator: enter the marks you obtained and the total marks. For example, 45 out of 60 equals 75%.</p>
+      </details>
+      <details>
+        <summary>Can I use decimal percentages?</summary>
+        <p>Yes. Values like 2.5% or 0.75% work in every box, which is handy for interest, tax and commission calculations.</p>
+      </details>
+      <details>
+        <summary>Is my data stored anywhere?</summary>
+        <p>No. Your numbers never leave your device — everything runs in your browser.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="percentage-calculator.js"></script>
+</body>
+</html>

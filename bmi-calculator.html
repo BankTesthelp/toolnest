@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Calculator — Check Your Body Mass Index Online Free — ToolNest</title>
+<meta name="description" content="Calculate your BMI instantly in metric (kg/cm) or imperial (lb/in) units and see your weight category: underweight, normal, overweight or obese. Free and private.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › BMI Calculator</p>
+  <div class="tool-head">
+    <h1>BMI Calculator — Body Mass Index</h1>
+    <p class="lede">Enter your weight and height to see your BMI and which weight category you fall into.</p>
+  </div>
+  <div class="privacy-note">🔒 Private by design — your numbers never leave your device. Everything runs in your browser.</div>
+
+  <div class="panel">
+    <div class="field">
+      <label for="units">Units</label>
+      <select id="units">
+        <option value="metric" selected>Metric — kilograms &amp; centimetres</option>
+        <option value="imperial">Imperial — pounds &amp; inches</option>
+      </select>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="weight" id="weightLabel">Weight (kg)</label>
+        <input type="number" id="weight" min="0" step="0.1" value="70" placeholder="e.g. 70">
+      </div>
+      <div class="field">
+        <label for="height" id="heightLabel">Height (cm)</label>
+        <input type="number" id="height" min="0" step="0.1" value="170" placeholder="e.g. 170">
+      </div>
+    </div>
+    <button type="button" class="btn" id="calcBtn">Calculate BMI</button>
+    <div class="error" id="error"></div>
+
+    <div class="result-box" id="result">
+      <div class="sub">Your BMI</div>
+      <div class="main" id="bmiValue">—</div>
+      <div class="sub"><strong id="bmiCategory">—</strong></div>
+      <p class="sub" id="bmiAdvice" style="max-width:520px;margin:10px auto 0"></p>
+      <div class="stats">
+        <div class="stat"><div class="v">Below 18.5</div><div class="k">Underweight</div></div>
+        <div class="stat"><div class="v">18.5 – 24.9</div><div class="k">Normal</div></div>
+        <div class="stat"><div class="v">25 – 29.9</div><div class="k">Overweight</div></div>
+        <div class="stat"><div class="v">30 &amp; above</div><div class="k">Obese</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="content">
+    <h2>How to use the BMI calculator</h2>
+    <ol>
+      <li>Choose metric (kg/cm) or imperial (lb/in) units.</li>
+      <li>Enter your weight and height — the result updates as you type.</li>
+      <li>Compare your BMI with the standard categories shown under the result.</li>
+    </ol>
+
+    <h2>What is BMI?</h2>
+    <p>Body Mass Index is your weight divided by the square of your height (kg/m²). It is the quick screening measure doctors and health organisations use to classify underweight, normal weight, overweight and obesity in adults. It doesn't measure body fat directly, so very muscular people can score high while being healthy — treat it as a guide, not a diagnosis.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What is a healthy BMI?</summary>
+        <p>For most adults, a BMI between 18.5 and 24.9 is considered the healthy range. Below 18.5 is underweight, 25–29.9 is overweight, and 30 or above is obese.</p>
+      </details>
+      <details>
+        <summary>How is BMI calculated?</summary>
+        <p>In metric units: weight in kilograms divided by height in metres squared. In imperial units: weight in pounds divided by height in inches squared, multiplied by 703.</p>
+      </details>
+      <details>
+        <summary>Is BMI accurate for everyone?</summary>
+        <p>BMI is a screening tool, not a full health assessment. It can misclassify athletes with high muscle mass, and it doesn't account for age, sex or where fat is stored. For personal health advice, speak to a doctor.</p>
+      </details>
+      <details>
+        <summary>Is my data stored anywhere?</summary>
+        <p>No. Your numbers never leave your device — everything runs in your browser and nothing is saved or sent.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="bmi-calculator.js"></script>
+</body>
+</html>

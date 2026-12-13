@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMI Calculator — Monthly Loan Instalment Calculator Online Free — ToolNest</title>
+<meta name="description" content="Calculate your monthly loan EMI instantly: enter the loan amount, annual interest rate and tenure to see the monthly instalment, total interest and total repayment. Free, no sign-up.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › EMI Calculator</p>
+  <div class="tool-head">
+    <h1>EMI Calculator — Monthly Loan Instalment</h1>
+    <p class="lede">Planning a home, car or personal loan? See your exact monthly instalment and the true total cost before you sign.</p>
+  </div>
+  <div class="privacy-note">🔒 Private by design — your numbers never leave your device. Everything runs in your browser.</div>
+
+  <div class="panel">
+    <div class="field">
+      <label for="amount">Loan amount</label>
+      <input type="number" id="amount" min="0" value="1000000" placeholder="e.g. 1000000">
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="rate">Annual interest rate (%)</label>
+        <input type="number" id="rate" min="0" step="0.01" value="12" placeholder="e.g. 12">
+      </div>
+      <div class="field">
+        <label for="years">Tenure (years)</label>
+        <input type="number" id="years" min="0" step="0.5" value="5" placeholder="e.g. 5">
+      </div>
+    </div>
+    <button type="button" class="btn" id="calcBtn">Calculate EMI</button>
+    <div class="error" id="error"></div>
+
+    <div class="result-box" id="result">
+      <div class="sub">Your monthly instalment (EMI)</div>
+      <div class="main" id="emiValue">—</div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="principalValue">—</div><div class="k">Loan amount</div></div>
+        <div class="stat"><div class="v" id="interestValue">—</div><div class="k">Total interest</div></div>
+        <div class="stat"><div class="v" id="totalValue">—</div><div class="k">Total repayment</div></div>
+        <div class="stat"><div class="v" id="monthsValue">—</div><div class="k">Instalments</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="content">
+    <h2>How to use the EMI calculator</h2>
+    <ol>
+      <li>Enter the amount you want to borrow.</li>
+      <li>Enter the bank's annual interest rate in percent.</li>
+      <li>Enter the repayment period in years (use 0.5 for six months, 1.5 for eighteen months, and so on).</li>
+      <li>Your monthly EMI, total interest and total repayment update instantly.</li>
+    </ol>
+
+    <h2>How EMI is calculated</h2>
+    <p>EMI uses the standard reducing-balance formula: <strong>EMI = P × r × (1+r)<sup>n</sup> ÷ ((1+r)<sup>n</sup> − 1)</strong>, where <em>P</em> is the loan amount, <em>r</em> is the monthly interest rate (annual rate ÷ 12 ÷ 100) and <em>n</em> is the number of monthly instalments. Early instalments are mostly interest; later ones mostly principal — but the monthly amount stays the same.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What is EMI?</summary>
+        <p>EMI (Equated Monthly Instalment) is the fixed amount you pay the bank every month until the loan is cleared. It covers both interest and part of the principal.</p>
+      </details>
+      <details>
+        <summary>Does a longer tenure reduce my EMI?</summary>
+        <p>Yes — spreading the loan over more years lowers the monthly instalment, but you pay much more interest in total. Try changing the tenure above and watch the total interest figure.</p>
+      </details>
+      <details>
+        <summary>Is this calculator accurate for bank loans?</summary>
+        <p>It uses the same formula banks use for fixed-rate, reducing-balance loans. Your bank may add processing fees, insurance or taxes, and floating rates can change over time, so treat the result as a close estimate.</p>
+      </details>
+      <details>
+        <summary>Which currency does it use?</summary>
+        <p>Any currency — rupees, dollars or pounds. The maths is identical; just enter the amount in your own currency.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="emi-calculator.js"></script>
+</body>
+</html>

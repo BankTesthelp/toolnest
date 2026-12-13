@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passport Photo Maker — 35×45mm &amp; 2×2 Inch Online Free — ToolNest</title>
+<meta name="description" content="Make a passport-size photo from any picture: crop to 35×45mm (413×531px) or 2×2 inch (600×600px), drag to position, zoom, and download a print-ready JPG. Free and private.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › Passport Photo Maker</p>
+  <div class="tool-head">
+    <h1>Passport Photo Maker — 35×45mm &amp; 2×2 Inch</h1>
+    <p class="lede">Turn any clear photo into an official-size passport photo. Drag to centre your face, zoom to frame it, download.</p>
+  </div>
+  <div class="privacy-note">🔒 Your files never leave your device — everything runs in your browser. No upload, no sign-up.</div>
+
+  <div class="panel">
+    <div class="dropzone" id="dropzone">
+      <div class="big">🪪</div>
+      <p>Tap to choose your photo, or drag &amp; drop it here</p>
+      <small>Use a clear, front-facing photo with a plain background</small>
+      <input type="file" id="fileInput" accept="image/*">
+    </div>
+    <p class="file-name" id="fileName"></p>
+
+    <div id="controls" style="display:none">
+      <div class="field">
+        <label>Photo size</label>
+        <div class="presets">
+          <button type="button" class="preset active" data-size="35x45">35 × 45 mm (413×531 px)</button>
+          <button type="button" class="preset" data-size="2x2">2 × 2 inch (600×600 px)</button>
+        </div>
+      </div>
+      <div class="preview" id="previewWrap">
+        <canvas id="cropCanvas" width="413" height="531"></canvas>
+        <p style="color:var(--muted);font-size:.9rem;margin:8px 0 0">Drag the photo to position your face in the centre.</p>
+      </div>
+      <div class="field">
+        <label for="zoom">Zoom</label>
+        <input type="range" id="zoom" min="100" max="300" value="100">
+      </div>
+      <button type="button" class="btn" id="downloadBtn">⬇ Download Passport Photo (JPG)</button>
+    </div>
+
+    <div class="error" id="error"></div>
+  </div>
+
+  <section class="content">
+    <h2>How to make a passport photo</h2>
+    <ol>
+      <li>Take or choose a clear, front-facing photo against a plain, light background — good daylight near a window works best.</li>
+      <li>Upload it above and pick your size: <strong>35×45&nbsp;mm</strong> (most countries) or <strong>2×2&nbsp;inch</strong> (USA and some visas).</li>
+      <li>Drag the photo so your face is centred, and use the zoom slider until your head fills most of the frame with a small margin above it.</li>
+      <li>Download the JPG. Print it at a photo shop or upload it to your form. If the form has a kilobyte limit, run it through our <a href="image-compressor.html">Image Compressor</a> afterwards.</li>
+    </ol>
+
+    <h2>Tips for an accepted photo</h2>
+    <ul>
+      <li>Face the camera straight on, both eyes open, neutral expression.</li>
+      <li>Use a plain white or light-coloured wall — no patterns or other people.</li>
+      <li>Avoid harsh shadows on your face; soft daylight is ideal.</li>
+      <li>Remove glasses if your country's rules require it, and keep hair off your face.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What size is a passport photo?</summary>
+        <p>Most countries use 35×45&nbsp;mm. At 300&nbsp;DPI print quality that is 413×531 pixels. The United States uses 2×2&nbsp;inch (600×600 pixels). This tool exports both sizes exactly.</p>
+      </details>
+      <details>
+        <summary>Can I print this at home or a photo shop?</summary>
+        <p>Yes. The downloaded JPG is print-ready at 300&nbsp;DPI. A photo shop can print it at 35×45&nbsp;mm or 2×2&nbsp;inch without any changes.</p>
+      </details>
+      <details>
+        <summary>Is my photo uploaded anywhere?</summary>
+        <p>No. Your files never leave your device — everything runs in your browser, so your ID photo stays completely private.</p>
+      </details>
+      <details>
+        <summary>The form wants the photo under 50KB. How?</summary>
+        <p>Download your passport photo here, then use our <a href="image-compressor.html">Image Compressor</a> with the 50KB preset. The dimensions stay the same, only the file size shrinks.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="passport-photo.js"></script>
+</body>
+</html>

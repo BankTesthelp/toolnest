@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Converter — JPG to PNG, PNG to JPG, WebP Online Free — ToolNest</title>
+<meta name="description" content="Convert images between JPG, PNG and WebP online for free. One click, adjustable quality, no sign-up — and your file never leaves your device.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › Image Converter</p>
+  <div class="tool-head">
+    <h1>Image Converter — JPG, PNG &amp; WebP</h1>
+    <p class="lede">Form only accepts JPG? Website needs WebP? Convert any image to JPG, PNG or WebP in one click.</p>
+  </div>
+  <div class="privacy-note">🔒 Your files never leave your device — everything runs in your browser. No upload, no sign-up.</div>
+
+  <div class="panel">
+    <div class="dropzone" id="dropzone">
+      <div class="big">🔄</div>
+      <p>Tap to choose an image, or drag &amp; drop it here</p>
+      <small>JPG, PNG or WebP — processed on your device only</small>
+      <input type="file" id="fileInput" accept="image/*">
+    </div>
+    <p class="file-name" id="fileName"></p>
+    <div class="preview" id="previewWrap"><img id="origPreview" alt="Your original image"></div>
+
+    <div id="controls" style="display:none">
+      <div class="field">
+        <label for="format">Convert to</label>
+        <select id="format">
+          <option value="image/jpeg" selected>JPG — best for photos &amp; forms</option>
+          <option value="image/png">PNG — lossless, keeps transparency</option>
+          <option value="image/webp">WebP — smallest files for websites</option>
+        </select>
+      </div>
+      <div class="field" id="qualityField">
+        <label for="quality">Quality: <span id="qualityVal">90%</span> <span class="hint">(higher = clearer, bigger file)</span></label>
+        <input type="range" id="quality" min="10" max="100" value="90">
+      </div>
+      <button type="button" class="btn" id="convertBtn">Convert Image</button>
+    </div>
+
+    <div class="error" id="error"></div>
+
+    <div class="result-box" id="result">
+      <div class="preview show"><img id="resultPreview" alt="Converted image preview"></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="origSize">—</div><div class="k">Original size</div></div>
+        <div class="stat"><div class="v" id="newSize">—</div><div class="k">Converted size</div></div>
+        <div class="stat"><div class="v" id="newFormat">—</div><div class="k">New format</div></div>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="downloadBtn">⬇ Download Converted Image</button>
+        <a class="btn secondary" href="image-converter.html">Convert Another</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="content">
+    <h2>How to convert an image</h2>
+    <ol>
+      <li>Choose your image using the upload box above.</li>
+      <li>Select the format you need — JPG, PNG or WebP — and adjust quality if you like.</li>
+      <li>The conversion happens instantly. Compare the file sizes, then tap <strong>Download</strong>.</li>
+    </ol>
+
+    <h2>JPG vs PNG vs WebP — which should you pick?</h2>
+    <p><strong>JPG</strong> is the universal choice for photographs and the format almost every online form accepts. <strong>PNG</strong> is lossless and supports transparent backgrounds, which makes it right for logos and signatures — but files are larger. <strong>WebP</strong> gives the smallest files at similar quality and is ideal for websites, though some older forms don't accept it yet.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I convert a PNG to JPG?</summary>
+        <p>Choose your PNG above, leave the format on <strong>JPG</strong>, and download. Any transparent areas become white, since JPG doesn't support transparency.</p>
+      </details>
+      <details>
+        <summary>Does converting reduce quality?</summary>
+        <p>Converting to PNG is lossless — no quality change. JPG and WebP use compression; at the default 90% quality the difference is invisible to the eye while the file gets much smaller.</p>
+      </details>
+      <details>
+        <summary>Is my image uploaded to a server?</summary>
+        <p>No. Your files never leave your device — everything runs in your browser, so conversion is private and instant.</p>
+      </details>
+      <details>
+        <summary>The form also has a size limit. What now?</summary>
+        <p>Convert to JPG first, then use our <a href="image-compressor.html">Image Compressor</a> to bring it under the exact kilobyte limit your form requires.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="image-converter.js"></script>
+</body>
+</html>

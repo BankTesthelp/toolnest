@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Resizer — Resize Photo to Exact Pixels Online Free — ToolNest</title>
+<meta name="description" content="Resize any image to exact pixel dimensions online for free. Passport-size and profile-picture presets, aspect-ratio lock, JPG or PNG output. Your photo never leaves your device.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">Tool<span>Nest</span></a>
+    <nav class="site-nav">
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="passport-photo.html">Passport Photo</a>
+      <a href="emi-calculator.html">EMI Calculator</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="index.html">Home</a> › Image Resizer</p>
+  <div class="tool-head">
+    <h1>Image Resizer — Change Photo Dimensions in Pixels</h1>
+    <p class="lede">Set an exact width and height for forms, profile pictures and websites — or tap a ready-made size preset.</p>
+  </div>
+  <div class="privacy-note">🔒 Your files never leave your device — everything runs in your browser. No upload, no sign-up.</div>
+
+  <div class="panel">
+    <div class="dropzone" id="dropzone">
+      <div class="big">📐</div>
+      <p>Tap to choose a photo, or drag &amp; drop it here</p>
+      <small>JPG, PNG or WebP — processed on your device only</small>
+      <input type="file" id="fileInput" accept="image/*">
+    </div>
+    <p class="file-name" id="fileName"></p>
+    <div class="preview" id="previewWrap"><img id="origPreview" alt="Your original photo"></div>
+
+    <div id="controls" style="display:none">
+      <div class="field">
+        <label>Size presets</label>
+        <div class="presets">
+          <button type="button" class="preset" data-w="413" data-h="531">Passport 35×45mm (413×531)</button>
+          <button type="button" class="preset" data-w="600" data-h="600">2×2 inch (600×600)</button>
+          <button type="button" class="preset" data-w="200" data-h="230">200×230</button>
+          <button type="button" class="preset" data-w="300" data-h="300">300×300</button>
+          <button type="button" class="preset" data-w="800" data-h="800">800×800</button>
+          <button type="button" class="preset" data-w="1920" data-h="1080">1920×1080</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="width">Width (px)</label>
+          <input type="number" id="width" min="1" max="10000">
+        </div>
+        <div class="field">
+          <label for="height">Height (px)</label>
+          <input type="number" id="height" min="1" max="10000">
+        </div>
+      </div>
+      <label class="checkline"><input type="checkbox" id="lockRatio" checked> Lock aspect ratio (avoid stretching)</label>
+      <div class="field">
+        <label for="format">Output format</label>
+        <select id="format">
+          <option value="image/jpeg" selected>JPG (smaller file)</option>
+          <option value="image/png">PNG (lossless)</option>
+        </select>
+      </div>
+      <button type="button" class="btn" id="resizeBtn">Resize Image</button>
+    </div>
+
+    <div class="error" id="error"></div>
+
+    <div class="result-box" id="result">
+      <div class="preview show"><img id="resultPreview" alt="Resized photo preview"></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="origDims">—</div><div class="k">Original</div></div>
+        <div class="stat"><div class="v" id="newDims">—</div><div class="k">New size</div></div>
+        <div class="stat"><div class="v" id="newSize">—</div><div class="k">File size</div></div>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="downloadBtn">⬇ Download Resized Photo</button>
+        <a class="btn secondary" href="image-resizer.html">Resize Another</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="content">
+    <h2>How to resize an image</h2>
+    <ol>
+      <li>Choose your photo using the upload box above.</li>
+      <li>Tap a preset (for example passport 413×531) or type your own width and height. Keep <strong>Lock aspect ratio</strong> on if you don't want the photo stretched.</li>
+      <li>Pick JPG for a smaller file or PNG for lossless quality.</li>
+      <li>Tap <strong>Resize Image</strong>, check the preview, and download.</li>
+    </ol>
+
+    <h2>Common photo sizes</h2>
+    <p>A 35×45&nbsp;mm passport photo printed at 300&nbsp;DPI is <strong>413×531 pixels</strong>; a 2×2&nbsp;inch photo is <strong>600×600 pixels</strong>. Many online forms ask for 200×230 or 300×300 pixel photos. If your form also has a kilobyte limit, resize first, then run the result through our <a href="image-compressor.html">Image Compressor</a>.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What size is a passport photo in pixels?</summary>
+        <p>At the standard 300 DPI print quality, 35×45 mm equals 413×531 pixels and 2×2 inch equals 600×600 pixels. Both are one-tap presets above. For cropping your face correctly, use the <a href="passport-photo.html">Passport Photo Maker</a>.</p>
+      </details>
+      <details>
+        <summary>Why does my photo look stretched?</summary>
+        <p>That happens when the new width and height don't match the photo's original proportions. Turn on <strong>Lock aspect ratio</strong> and change only one side — the other adjusts automatically. Exact-size presets turn the lock off, so use them with a photo that is already roughly the right shape.</p>
+      </details>
+      <details>
+        <summary>Is my photo uploaded anywhere?</summary>
+        <p>No. Your files never leave your device — everything runs in your browser, so your photos stay private.</p>
+      </details>
+      <details>
+        <summary>Can I make an image bigger?</summary>
+        <p>Yes, you can enter larger dimensions, but enlarging cannot add detail that wasn't in the original — very large enlargements will look soft.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Tool<span>Nest</span></a>
+        <p>Free online tools that run entirely in your browser. Your files never leave your device.</p>
+      </div>
+      <div>
+        <h4>Image Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html">Image Compressor</a></li>
+          <li><a href="image-resizer.html">Image Resizer</a></li>
+          <li><a href="image-converter.html">Image Converter</a></li>
+          <li><a href="passport-photo.html">Passport Photo Maker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="emi-calculator.html">EMI Calculator</a></li>
+          <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+          <li><a href="age-calculator.html">Age Calculator</a></li>
+          <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ToolNest</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 ToolNest. All tools are free to use.</div>
+  </div>
+</footer>
+<script src="common.js"></script>
+<script src="image-resizer.js"></script>
+</body>
+</html>
